@@ -1,0 +1,10 @@
+[Unit]
+Description=Reel Knowledge Video Processor Service
+After=network.target
+
+[Service]
+Type=oneshot
+User=home_server
+WorkingDirectory=/home/home_server/reel_scrapper/reel_knowledge
+# Ejecutamos el procesado usando el entorno de uv
+ExecStart=/home/home_server/reel_scrapper/reel_knowledge/.venv/bin/python main.py process

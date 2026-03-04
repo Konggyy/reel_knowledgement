@@ -1,0 +1,11 @@
+[Unit]
+Description=Timer for Reel Knowledge Video Processor (Every 30 mins)
+
+[Timer]
+# Se ejecuta cada 30 minutos
+OnBootSec=5min
+OnUnitActiveSec=30min
+Unit=reel-knowledge-processor.service
+
+[Install]
+WantedBy=timers.target

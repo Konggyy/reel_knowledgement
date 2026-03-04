@@ -1,0 +1,15 @@
+[Unit]
+Description=Reel Knowledge Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=home_server
+WorkingDirectory=/home/home_server/reel_scrapper/reel_knowledge
+# Usamos el entorno virtual de uv
+ExecStart=/home/home_server/reel_scrapper/reel_knowledge/.venv/bin/python main.py bot
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Archivos Temporales y Datos Locales (IMPORTANTE NO SUBIR)
+data/audio/*
+data/videos/*
+data/meta/*
+data/embeddings/*
+data/db/*
+obsidian_vault/*
+*cookie*.txt
+*cookie*.json
+*token*.json
+
+# Mantener la estructura de carpetas
+!data/audio/.gitkeep
+!data/videos/.gitkeep
+!data/meta/.gitkeep
+!data/embeddings/.gitkeep
+!data/db/.gitkeep
+!obsidian_vault/.gitkeep
